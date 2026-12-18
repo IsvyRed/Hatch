@@ -293,7 +293,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xxies"]
-size = Vector2(20, 41)
+size = Vector2(20, 40)
 
 [node name="Player" type="Area2D" unique_id=510105799]
 z_index = 2

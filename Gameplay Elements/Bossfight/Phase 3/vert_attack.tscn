@@ -1,7 +1,19 @@
-[gd_scene load_steps=5 format=3 uid="uid://boqjg5y1vjoat"]
+[gd_scene format=3 uid="uid://boqjg5y1vjoat"]
 
 [ext_resource type="Script" uid="uid://gulqiq81m4tk" path="res://vert_attack.gd" id="1_hy282"]
-[ext_resource type="Texture2D" uid="uid://ddvye1k3yt3fv" path="res://Sprites/Bossfight/Phase 3/VBossWarning.png" id="2_5x7aj"]
+[ext_resource type="Texture2D" uid="uid://8ksd45xpbp5f" path="res://Sprites/Bossfight/Phase 3/VBossWarning1.png" id="2_uxw2x"]
+[ext_resource type="Texture2D" uid="uid://d4it5lkxhtekc" path="res://Sprites/Bossfight/Phase 3/VBossWarning2.png" id="3_dffek"]
+[ext_resource type="Texture2D" uid="uid://2rqja76hyxl8" path="res://Sprites/Bossfight/Phase 3/VBossWarning3.png" id="4_jxgyj"]
+[ext_resource type="Texture2D" uid="uid://mf6hx1h640px" path="res://Sprites/Bossfight/Phase 3/VBossWarning4.png" id="5_tpj2d"]
+[ext_resource type="Texture2D" uid="uid://cxe5ucn0a0o1" path="res://Sprites/Bossfight/Phase 3/VBossWarning5.png" id="6_ps8qo"]
+[ext_resource type="Texture2D" uid="uid://cmxobnb41r60r" path="res://Sprites/Bossfight/Phase 3/VBossWarning6.png" id="7_lgywh"]
+[ext_resource type="Texture2D" uid="uid://day0c8xovyinp" path="res://Sprites/Bossfight/Phase 3/VBossWarning7.png" id="8_8ba18"]
+[ext_resource type="Texture2D" uid="uid://b067jxti4ibrf" path="res://Sprites/Bossfight/Phase 3/VBossWarning8.png" id="9_8ba18"]
+[ext_resource type="Texture2D" uid="uid://dh56nql1yhhsg" path="res://Sprites/Bossfight/Phase 3/VBossWarning9.png" id="10_tbmqt"]
+[ext_resource type="Texture2D" uid="uid://cybxlb0s6pxky" path="res://Sprites/Bossfight/Phase 3/VBossWarning10.png" id="11_3awni"]
+[ext_resource type="Texture2D" uid="uid://56aowrmxtsac" path="res://Sprites/Bossfight/Phase 3/VBossWarning11.png" id="12_y6kc3"]
+[ext_resource type="Texture2D" uid="uid://drc6rl0l2bcjj" path="res://Sprites/Bossfight/Phase 3/VBossWarning12.png" id="13_suyoe"]
+[ext_resource type="Texture2D" uid="uid://bddmdtqvm8v8f" path="res://Sprites/Bossfight/Phase 3/VBossWarning13.png" id="14_3j02v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_5x7aj"]
 size = Vector2(20, 800)
@@ -10,28 +22,98 @@ size = Vector2(20, 800)
 animations = [{
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("2_5x7aj")
+"texture": ExtResource("2_uxw2x")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_dffek")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jxgyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tpj2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ps8qo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lgywh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8ba18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8ba18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tbmqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3awni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y6kc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_suyoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3j02v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_jxgyj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_tpj2d")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ps8qo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_lgywh")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_8ba18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_8ba18")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_tbmqt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_3awni")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_y6kc3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_suyoe")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_3j02v")
 }],
-"loop": false,
+"loop": 1,
 "name": &"default",
-"speed": 12.0
+"speed": 8.0
 }]
 
-[node name="VertAttack" type="Area2D"]
+[node name="VertAttack" type="Area2D" unique_id=241476011]
 collision_layer = 0
 collision_mask = 0
 script = ExtResource("1_hy282")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1633307571]
 shape = SubResource("RectangleShape2D_5x7aj")
 
-[node name="WarningTimer" type="Timer" parent="."]
+[node name="WarningTimer" type="Timer" parent="." unique_id=811249831]
+unique_name_in_owner = true
 one_shot = true
 
-[node name="LifespanOffset" type="Timer" parent="."]
+[node name="LifespanOffset" type="Timer" parent="." unique_id=1133855588]
 one_shot = true
 
-[node name="WarningSprite" type="AnimatedSprite2D" parent="."]
+[node name="WarningSprite" type="AnimatedSprite2D" parent="." unique_id=1237738171]
 visible = false
 scale = Vector2(5, 5)
 sprite_frames = SubResource("SpriteFrames_bv0cj")

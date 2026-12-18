@@ -1,4 +1,4 @@
-[gd_scene load_steps=5 format=3 uid="uid://dsc743f1aswu8"]
+[gd_scene format=3 uid="uid://dsc743f1aswu8"]
 
 [ext_resource type="Script" uid="uid://gulqiq81m4tk" path="res://vert_attack.gd" id="1_47hls"]
 [ext_resource type="Texture2D" uid="uid://ddvye1k3yt3fv" path="res://Sprites/Bossfight/Phase 3/VBossWarning.png" id="2_negq4"]
@@ -12,26 +12,27 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("2_negq4")
 }],
-"loop": false,
+"loop": 0,
 "name": &"default",
 "speed": 12.0
 }]
 
-[node name="HorAttack" type="Area2D"]
+[node name="HorAttack" type="Area2D" unique_id=195292964]
 collision_layer = 0
 collision_mask = 0
 script = ExtResource("1_47hls")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=582661268]
 shape = SubResource("RectangleShape2D_47hls")
 
-[node name="WarningTimer" type="Timer" parent="."]
+[node name="WarningTimer" type="Timer" parent="." unique_id=487135061]
+unique_name_in_owner = true
 one_shot = true
 
-[node name="LifespanOffset" type="Timer" parent="."]
+[node name="LifespanOffset" type="Timer" parent="." unique_id=933854087]
 one_shot = true
 
-[node name="WarningSprite" type="AnimatedSprite2D" parent="."]
+[node name="WarningSprite" type="AnimatedSprite2D" parent="." unique_id=428965766]
 visible = false
 rotation = 1.5707964
 scale = Vector2(5, 5)

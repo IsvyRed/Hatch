@@ -1,161 +1,159 @@
-[gd_scene load_steps=6 format=3 uid="uid://ch3wy2p37duya"]
+[gd_scene format=3 uid="uid://ch3wy2p37duya"]
 
 [ext_resource type="Script" uid="uid://muray7cdpk6c" path="res://Gameplay Elements/phase_three.gd" id="1_au0ei"]
-[ext_resource type="Texture2D" uid="uid://baorxlc206kah" path="res://Sprites/Bossfight/Phase 1/Platform7.png" id="2_bneyb"]
+[ext_resource type="Texture2D" uid="uid://cgy7r5ofrpqev" path="res://Sprites/Bossfight/Phase 3/Final Platform.png" id="2_8xbwp"]
 [ext_resource type="PackedScene" uid="uid://dxh7vnusjnor2" path="res://Gameplay Elements/valid_tile.tscn" id="3_8xbwp"]
-[ext_resource type="PackedScene" uid="uid://boqjg5y1vjoat" path="res://Gameplay Elements/Bossfight/Phase 3/vert_attack.tscn" id="3_bneyb"]
 [ext_resource type="PackedScene" uid="uid://cwh7sdilh4bx" path="res://Gameplay Elements/death_tile.tscn" id="4_bneyb"]
 
-[node name="PhaseThree" type="Marker2D"]
+[node name="PhaseThree" type="Marker2D" unique_id=1358625342]
 script = ExtResource("1_au0ei")
 
-[node name="Platform" type="Sprite2D" parent="."]
-scale = Vector2(5, 5)
-texture = ExtResource("2_bneyb")
+[node name="Platform" type="Sprite2D" parent="." unique_id=475952364]
+scale = Vector2(2.5, 2.5)
+texture = ExtResource("2_8xbwp")
 
-[node name="VertAttack" parent="." instance=ExtResource("3_bneyb")]
-position = Vector2(1, -8)
+[node name="ValidTiles" type="Marker2D" parent="." unique_id=1217878515]
 
-[node name="ValidTiles" type="Marker2D" parent="."]
-
-[node name="ValidTile12" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile12" parent="ValidTiles" unique_id=1162175528 instance=ExtResource("3_8xbwp")]
 position = Vector2(400, -200)
 
-[node name="ValidTile11" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile11" parent="ValidTiles" unique_id=270678057 instance=ExtResource("3_8xbwp")]
 position = Vector2(400, 200)
 
-[node name="ValidTile10" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile10" parent="ValidTiles" unique_id=709466 instance=ExtResource("3_8xbwp")]
 position = Vector2(400, 0)
 
-[node name="ValidTile1" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile1" parent="ValidTiles" unique_id=593468610 instance=ExtResource("3_8xbwp")]
 position = Vector2(200, 0)
 
-[node name="ValidTile2" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile2" parent="ValidTiles" unique_id=1260109377 instance=ExtResource("3_8xbwp")]
 
-[node name="ValidTile3" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile3" parent="ValidTiles" unique_id=315196773 instance=ExtResource("3_8xbwp")]
 position = Vector2(200, -200)
 
-[node name="ValidTile4" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile4" parent="ValidTiles" unique_id=1561111835 instance=ExtResource("3_8xbwp")]
 position = Vector2(0, -200)
 
-[node name="ValidTile5" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile5" parent="ValidTiles" unique_id=1511921180 instance=ExtResource("3_8xbwp")]
 position = Vector2(-200, -200)
 
-[node name="ValidTile6" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile6" parent="ValidTiles" unique_id=1957335990 instance=ExtResource("3_8xbwp")]
 position = Vector2(-200, 0)
 
-[node name="ValidTile7" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile7" parent="ValidTiles" unique_id=358617751 instance=ExtResource("3_8xbwp")]
 position = Vector2(-200, 200)
 
-[node name="ValidTile8" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile8" parent="ValidTiles" unique_id=1640544892 instance=ExtResource("3_8xbwp")]
 position = Vector2(0, 200)
 
-[node name="ValidTile9" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile9" parent="ValidTiles" unique_id=1787438683 instance=ExtResource("3_8xbwp")]
 position = Vector2(200, 200)
 
-[node name="ValidTile13" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile13" parent="ValidTiles" unique_id=995257755 instance=ExtResource("3_8xbwp")]
 position = Vector2(400, -400)
 
-[node name="ValidTile14" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile14" parent="ValidTiles" unique_id=952262250 instance=ExtResource("3_8xbwp")]
 position = Vector2(200, -400)
 
-[node name="ValidTile15" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile15" parent="ValidTiles" unique_id=1326493439 instance=ExtResource("3_8xbwp")]
 position = Vector2(0, -400)
 
-[node name="ValidTile16" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile16" parent="ValidTiles" unique_id=99472254 instance=ExtResource("3_8xbwp")]
 position = Vector2(-200, -400)
 
-[node name="ValidTile17" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile17" parent="ValidTiles" unique_id=1945317365 instance=ExtResource("3_8xbwp")]
 position = Vector2(-400, -400)
 
-[node name="ValidTile18" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile18" parent="ValidTiles" unique_id=144746547 instance=ExtResource("3_8xbwp")]
 position = Vector2(-400, -200)
 
-[node name="ValidTile19" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile19" parent="ValidTiles" unique_id=1512922771 instance=ExtResource("3_8xbwp")]
 position = Vector2(-400, 0)
 
-[node name="ValidTile20" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile20" parent="ValidTiles" unique_id=1843559198 instance=ExtResource("3_8xbwp")]
 position = Vector2(-400, 200)
 
-[node name="ValidTile21" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile21" parent="ValidTiles" unique_id=1633999224 instance=ExtResource("3_8xbwp")]
 position = Vector2(-400, 400)
 
-[node name="ValidTile22" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile22" parent="ValidTiles" unique_id=2109368686 instance=ExtResource("3_8xbwp")]
 position = Vector2(-200, 400)
 
-[node name="ValidTile23" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile23" parent="ValidTiles" unique_id=532667981 instance=ExtResource("3_8xbwp")]
 position = Vector2(0, 400)
 
-[node name="ValidTile24" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile24" parent="ValidTiles" unique_id=672034853 instance=ExtResource("3_8xbwp")]
 position = Vector2(200, 400)
 
-[node name="ValidTile25" parent="ValidTiles" instance=ExtResource("3_8xbwp")]
+[node name="ValidTile25" parent="ValidTiles" unique_id=1188929949 instance=ExtResource("3_8xbwp")]
 position = Vector2(400, 400)
 
-[node name="DeathTiles" type="Marker2D" parent="."]
+[node name="DeathTiles" type="Marker2D" parent="." unique_id=1048551203]
 
-[node name="DeathTile" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile" parent="DeathTiles" unique_id=1040140949 instance=ExtResource("4_bneyb")]
 position = Vector2(600, 0)
 
-[node name="DeathTile2" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile2" parent="DeathTiles" unique_id=118950922 instance=ExtResource("4_bneyb")]
 position = Vector2(600, 200)
 
-[node name="DeathTile3" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile3" parent="DeathTiles" unique_id=1247951844 instance=ExtResource("4_bneyb")]
 position = Vector2(600, 400)
 
-[node name="DeathTile4" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile4" parent="DeathTiles" unique_id=308804740 instance=ExtResource("4_bneyb")]
 position = Vector2(600, -200)
 
-[node name="DeathTile5" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile5" parent="DeathTiles" unique_id=265142881 instance=ExtResource("4_bneyb")]
 position = Vector2(600, -400)
 
-[node name="DeathTile6" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile6" parent="DeathTiles" unique_id=745050333 instance=ExtResource("4_bneyb")]
 position = Vector2(0, 600)
 
-[node name="DeathTile7" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile7" parent="DeathTiles" unique_id=2459272 instance=ExtResource("4_bneyb")]
 position = Vector2(200, 600)
 
-[node name="DeathTile8" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile8" parent="DeathTiles" unique_id=1756676545 instance=ExtResource("4_bneyb")]
 position = Vector2(400, 600)
 
-[node name="DeathTile9" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile9" parent="DeathTiles" unique_id=229556032 instance=ExtResource("4_bneyb")]
 position = Vector2(-200, 600)
 
-[node name="DeathTile10" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile10" parent="DeathTiles" unique_id=1949884729 instance=ExtResource("4_bneyb")]
 position = Vector2(-400, 600)
 
-[node name="DeathTile11" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile11" parent="DeathTiles" unique_id=465198591 instance=ExtResource("4_bneyb")]
 position = Vector2(-600, 400)
 
-[node name="DeathTile12" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile12" parent="DeathTiles" unique_id=2114659718 instance=ExtResource("4_bneyb")]
 position = Vector2(-600, 200)
 
-[node name="DeathTile13" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile13" parent="DeathTiles" unique_id=1374632261 instance=ExtResource("4_bneyb")]
 position = Vector2(-600, 0)
 
-[node name="DeathTile14" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile14" parent="DeathTiles" unique_id=1984465276 instance=ExtResource("4_bneyb")]
 position = Vector2(-600, -200)
 
-[node name="DeathTile15" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile15" parent="DeathTiles" unique_id=2024743335 instance=ExtResource("4_bneyb")]
 position = Vector2(-600, -400)
 
-[node name="DeathTile16" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile16" parent="DeathTiles" unique_id=1734226990 instance=ExtResource("4_bneyb")]
 position = Vector2(-400, -600)
 
-[node name="DeathTile17" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile17" parent="DeathTiles" unique_id=2123673503 instance=ExtResource("4_bneyb")]
 position = Vector2(-200, -600)
 
-[node name="DeathTile18" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile18" parent="DeathTiles" unique_id=345320371 instance=ExtResource("4_bneyb")]
 position = Vector2(0, -600)
 
-[node name="DeathTile19" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile19" parent="DeathTiles" unique_id=2076732418 instance=ExtResource("4_bneyb")]
 position = Vector2(200, -600)
 
-[node name="DeathTile20" parent="DeathTiles" instance=ExtResource("4_bneyb")]
+[node name="DeathTile20" parent="DeathTiles" unique_id=1513325676 instance=ExtResource("4_bneyb")]
 position = Vector2(400, -600)
 
-[node name="AttackTimer" type="Timer" parent="."]
-wait_time = 3.0
-autostart = true
+[node name="DelayTimer" type="Timer" parent="." unique_id=127539011]
+one_shot = true
 
-[connection signal="timeout" from="AttackTimer" to="." method="_on_attack_timer_timeout"]
+[node name="TESTCAMERA" type="Camera2D" parent="." unique_id=1052855946]
+zoom = Vector2(0.7, 0.7)
+
+[connection signal="timeout" from="DelayTimer" to="." method="executeAtkCont"]

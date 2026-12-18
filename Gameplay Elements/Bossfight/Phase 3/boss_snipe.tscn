@@ -1,0 +1,152 @@
+[gd_scene format=3 uid="uid://cnr3fg2jdynuh"]
+
+[ext_resource type="Texture2D" uid="uid://bl2vm6cms4xhw" path="res://Sprites/Bossfight/Phase 3/BossSnipe1.png" id="1_ma2sp"]
+[ext_resource type="Texture2D" uid="uid://du1tqdikkq1ls" path="res://Sprites/Bossfight/Phase 3/BossSnipe2.png" id="2_v5i25"]
+[ext_resource type="Texture2D" uid="uid://bxjv71wo3ay2i" path="res://Sprites/Bossfight/Phase 3/BossSnipe3.png" id="3_x0hbw"]
+[ext_resource type="Texture2D" uid="uid://d2guwhs5gqd0q" path="res://Sprites/Bossfight/Phase 3/BossSnipe4.png" id="4_eix8e"]
+[ext_resource type="Texture2D" uid="uid://cdt6101hgnolr" path="res://Sprites/Bossfight/Phase 3/BossSnipe5.png" id="5_o3kg8"]
+[ext_resource type="Texture2D" uid="uid://c1vypxvt2rvyw" path="res://Sprites/Bossfight/Phase 3/BossSnipe6.png" id="6_7xwg1"]
+[ext_resource type="Texture2D" uid="uid://btjyu2uxdbmrd" path="res://Sprites/Bossfight/Phase 3/BossSnipe7.png" id="7_1jk3o"]
+[ext_resource type="Texture2D" uid="uid://dmccyuh6mgcu8" path="res://Sprites/Bossfight/Phase 3/BossSnipe8.png" id="8_jfk1n"]
+[ext_resource type="Texture2D" uid="uid://dfdiopadwn1b" path="res://Sprites/Bossfight/Phase 3/BossSnipe9.png" id="9_lo7n2"]
+[ext_resource type="Texture2D" uid="uid://d1dhj1fbeiur2" path="res://Sprites/Bossfight/Phase 3/BossSnipe10.png" id="10_2id3l"]
+[ext_resource type="Texture2D" uid="uid://bega4kx81qbi4" path="res://Sprites/Bossfight/Phase 3/BossSnipe11.png" id="11_vuc7q"]
+[ext_resource type="Texture2D" uid="uid://bvkw3cixy6cu4" path="res://Sprites/Bossfight/Phase 3/BossSnipe12.png" id="12_o651i"]
+[ext_resource type="Texture2D" uid="uid://bfemp7xb07b7g" path="res://Sprites/Bossfight/Phase 3/BossSnipe13.png" id="13_bq3n6"]
+[ext_resource type="Texture2D" uid="uid://cynj2hpj7d8fp" path="res://Sprites/Bossfight/Phase 3/BossSnipe14.png" id="14_jfk1n"]
+[ext_resource type="Texture2D" uid="uid://bcvauwp2vnvio" path="res://Sprites/Bossfight/Phase 3/BossSnipe15.png" id="15_lo7n2"]
+[ext_resource type="Texture2D" uid="uid://7n5mfmfu27q4" path="res://Sprites/Bossfight/Phase 3/BossSnipe17.png" id="17_vuc7q"]
+[ext_resource type="Texture2D" uid="uid://c5pkus0lkfsqi" path="res://Sprites/Bossfight/Phase 3/BossSnipe18.png" id="18_o651i"]
+[ext_resource type="Texture2D" uid="uid://yib0f0u2amwq" path="res://Sprites/Bossfight/Phase 3/BossSnipe19.png" id="19_bq3n6"]
+[ext_resource type="Texture2D" uid="uid://bbv2tyrt35ybg" path="res://Sprites/Bossfight/Phase 3/BossSnipe20.png" id="20_tftsp"]
+
+[sub_resource type="GDScript" id="GDScript_1ekwy"]
+script/source = "extends Area2D
+func attack(warningTime):
+	$WarningTimer.wait_time = warningTime
+	$Lifespan.wait_time = warningTime + 0.50
+	$WarningTimer.start()
+	$Lifespan.start()
+	$WarningAnim.speed_scale = 1.0 / warningTime
+	$WarningAnim.play() 
+
+func _on_warning_timer_timeout():
+	$AttackAnim.visible = true
+	$AttackAnim.play()
+	set_collision_mask_value(3,true)
+	$ActiveTimer.start()
+
+func _on_active_timer_timeout():
+	set_collision_mask_value(3,false)
+
+func _on_lifespan_timeout():
+	queue_free()
+"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_kbolr"]
+size = Vector2(50, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_kbolr"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ma2sp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_v5i25")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_x0hbw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_eix8e")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_o3kg8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_7xwg1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_1jk3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_jfk1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_lo7n2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_2id3l")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_vuc7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_o651i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_bq3n6")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 12.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_tftsp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_jfk1n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_lo7n2")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_vuc7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_o651i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_bq3n6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_tftsp")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 14.0
+}]
+
+[node name="BossSnipe" type="Area2D" unique_id=2140303773]
+collision_layer = 0
+collision_mask = 0
+script = SubResource("GDScript_1ekwy")
+
+[node name="WarningTimer" type="Timer" parent="." unique_id=752303614]
+
+[node name="ActiveTimer" type="Timer" parent="." unique_id=545294620]
+wait_time = 0.16
+
+[node name="Lifespan" type="Timer" parent="." unique_id=1904851140]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=877281111]
+shape = SubResource("RectangleShape2D_kbolr")
+
+[node name="WarningAnim" type="AnimatedSprite2D" parent="." unique_id=492602084]
+position = Vector2(0, -575)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_kbolr")
+frame = 12
+frame_progress = 1.0
+
+[node name="AttackAnim" type="AnimatedSprite2D" parent="." unique_id=1640686378]
+visible = false
+position = Vector2(0, -575)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_tftsp")
+
+[connection signal="timeout" from="WarningTimer" to="." method="_on_warning_timer_timeout"]
+[connection signal="timeout" from="ActiveTimer" to="." method="_on_active_timer_timeout"]
+[connection signal="timeout" from="Lifespan" to="." method="_on_lifespan_timeout"]

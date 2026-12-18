@@ -47,7 +47,7 @@ func exit(): #on win
 #OTHER FUNCTIONS
 func spawnPlatform(platform):
 	platform.z_index = -6
-	if damageTaken >= 100:
+	if damageTaken >= 10: # -------------------HEALTH HERE
 		exit()
 	platform.position.x = queuedPlatformX
 	queuedPlatformX += 200

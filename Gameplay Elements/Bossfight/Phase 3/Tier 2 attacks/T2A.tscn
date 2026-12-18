@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://captsd3u3upla"]
+
+[ext_resource type="Script" uid="uid://6shh7t7f5whr" path="res://Gameplay Elements/Bossfight/Phase 3/Tier 2 attacks/t_2a.gd" id="1_n44n3"]
+
+[node name="T2A" type="Marker2D" unique_id=598477061]
+script = ExtResource("1_n44n3")
+
+[node name="SweepCycle" type="Timer" parent="." unique_id=732568495]
+wait_time = 0.5
+
+[node name="ExitTimer" type="Timer" parent="." unique_id=1171421590]
+wait_time = 2.1
+autostart = true
+
+[connection signal="timeout" from="SweepCycle" to="." method="_on_sweep_cycle_timeout"]
+[connection signal="timeout" from="ExitTimer" to="." method="quit"]
